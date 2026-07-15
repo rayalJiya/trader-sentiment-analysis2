@@ -1,0 +1,9 @@
+# Raw trade file is large (~47MB) and is left out by default.
+# Download it (link in README) and drop it in data/historical_data.csv to reproduce results.
+data/historical_data.csv
+data/merged_trades_with_sentiment.csv
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
