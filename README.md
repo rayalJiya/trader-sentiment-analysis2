@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Trader Performance vs. Bitcoin Market Sentiment
 
 Analysis of ~211K Hyperliquid trade executions (32 accounts, May 2023 – May 2025) against the
@@ -88,3 +89,6 @@ python src/03_generate_charts.py
 ## License
 
 Data provided as part of the Primetrade.ai hiring assignment; used here for analysis purposes only.
+=======
+# trader-sentiment-analysis2
+>>>>>>> 979ec9b06bee323e181ec25985cafa0b2addb176
